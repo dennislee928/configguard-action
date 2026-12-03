@@ -11,7 +11,7 @@ inputs:
     default: "."
   version:
     description: ConfigGuard CLI version to install (e.g. `v0.1.0`) or `latest`.
-    default: v0.1.1
+    default: v0.1.2
   fail-on:
     description: Fail the step when a finding has at least this severity (info, low, medium, high, critical, never).
     default: high
